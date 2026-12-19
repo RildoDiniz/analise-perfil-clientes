@@ -2,11 +2,6 @@
 
 English version: https://github.com/RildoDiniz/customer-profile-analysis
 
-> ⚠️ **Dados fictícios de exemplo.** A base `data/clientes_exemplo.csv` foi gerada
-> artificialmente (seed 42, 200 linhas) apenas para demonstrar esta análise.
-> **Não são clientes reais de nenhuma empresa** e nenhum resultado aqui
-> descreve clientes de verdade.
-
 ## Pergunta de negócio
 
 Quem são os clientes e o número de filhos tem relação com o salário?
